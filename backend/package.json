@@ -1,0 +1,20 @@
+{
+  "name": "month3-challenge-backend",
+  "version": "1.0.0",
+  "private": true,
+  "type": "commonjs",
+  "scripts": {
+    "dev": "node src/server.js",
+    "start": "node src/server.js",
+    "migrate": "psql $DATABASE_URL -f migrations/001_schema.sql",
+    "migrate:indexes": "psql $DATABASE_URL -f migrations/002_indexes.sql",
+    "seed": "node seed/seed.js"
+  },
+  "dependencies": {
+    "compression": "^1.7.4",
+    "express": "^4.21.0",
+    "ioredis": "^5.4.1",
+    "pg": "^8.13.0",
+    "sharp": "^0.33.5"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(dir C:\\\\Users\\\\LakminaEgodawatthaBI\\\\source\\\\repos\\\\SSE Role Base Traning\\\\lakmina-sse-month-3- Performance Optimization\\\\backend\\\\src\\\\routes *)",
+      "Bash(dir C:\\\\Users\\\\LakminaEgodawatthaBI\\\\source\\\\repos\\\\SSE Role Base Traning\\\\lakmina-sse-month-3- Performance Optimization\\\\benchmarks *)",
+      "Bash(dir C:\\\\Users\\\\LakminaEgodawatthaBI\\\\source\\\\repos\\\\SSE Role Base Traning\\\\lakmina-sse-month-3- Performance Optimization\\\\docs\\\\submission-template *)",
+      "PowerShell(Get-NetTCPConnection *)",
+      "PowerShell(docker compose exec *)",
+      "PowerShell(docker compose *)",
+      "PowerShell(docker compose logs *)",
+      "PowerShell(Test-Path *)",
+      "PowerShell($env:Path = \"C:\\\\Users\\\\LakminaEgodawatthaBI\\\\AppData\\\\Local\\\\nvs\\\\node\\\\25.9.0\\\\x64;$env:Path\"; cd \"C:\\\\Users\\\\LakminaEgodawatthaBI\\\\source\\\\repos\\\\SSE Role Base Traning\\\\lakmina-sse-month-3- Performance Optimization\\\\frontend\"; node node_modules/vite/bin/vite.js preview --host 127.0.0.1 --port 4173)",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\\\\n\" http://127.0.0.1:4173/)",
+      "PowerShell(npm *)",
+      "PowerShell($env:Path = \"C:\\\\Users\\\\LakminaEgodawatthaBI\\\\AppData\\\\Local\\\\nvs\\\\node\\\\25.9.0\\\\x64;$env:Path\"; $env:CHROME_PATH = \"C:\\\\Program Files\\\\Google\\\\Chrome\\\\Application\\\\chrome.exe\"; cd \"C:\\\\Users\\\\LakminaEgodawatthaBI\\\\source\\\\repos\\\\SSE Role Base Traning\\\\lakmina-sse-month-3- Performance Optimization\"; node \"node_modules\\\\lighthouse\\\\cli\\\\index.js\" \"http://127.0.0.1:4173/\" --only-categories=performance --preset=desktop --chrome-flags=\"--headless --no-sandbox --disable-gpu\" --output=json --output-path=lh-reports\\\\lh-Home.json 2>&1 | Out-String)"
+    ]
+  }
+}

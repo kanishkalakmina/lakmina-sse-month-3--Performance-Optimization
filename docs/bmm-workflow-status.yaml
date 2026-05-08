@@ -1,0 +1,38 @@
+project:
+  name: "Month3 Performance Challenge"
+  type: "web-app"
+  level: 2
+  initialized_at: "2026-05-08T00:00:00Z"
+
+phases:
+  phase_1_product_brief:
+    status: "completed"
+    artifact: "challenge.txt"
+    note: "Product brief is the existing challenge.txt — fixed scope from training program"
+
+  phase_2_prd:
+    status: "required"
+    artifact: "docs/PRD.md"
+
+  phase_3_architecture:
+    status: "required"
+    artifact: "docs/ARCHITECTURE.md"
+
+  phase_4_stories:
+    status: "in_progress"
+    artifact_dir: "docs/stories"
+
+deliverables:
+  - file: "lakmina-month3-audit.md"
+    status: "pending"
+  - file: "lakmina-month3-metrics.md"
+    status: "pending"
+  - file: "lakmina-month3-optimizations.md"
+    status: "pending"
+  - file: "lakmina-month3-caching.md"
+    status: "pending"
+
+success_criteria:
+  - "70% reduction in average page load time across Home, Product List, Product Detail, Search"
+  - "All four deliverable docs completed per CHALLENGE.md rubric"
+  - "At least 6 documented optimizations (2 DB, 2 backend, 2 frontend) + caching strategy"

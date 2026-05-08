@@ -1,0 +1,19 @@
+{
+  "name": "lakmina-sse-month-3--performance-optimization",
+  "version": "1.0.0",
+  "description": "A deliberately-slow e-commerce app for the BISTEC Hearts Academy senior-engineer track, Month 3: Performance Optimization.",
+  "main": "index.js",
+  "directories": {
+    "doc": "docs"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "lighthouse": "^13.3.0"
+  }
+}
